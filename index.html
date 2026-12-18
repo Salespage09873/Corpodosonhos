@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Corpo dos Sonhos | Transformação em 20 Dias</title>
-    <!-- Fontes Montserrat e Open Sans -->
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -12,7 +11,7 @@
             --bg-card: #121212;
             --bg-panel: #1a1a1a;
             --mint: #98FFD8;
-            --yellow-highlight: #FFD700; /* Amarelo Chamativo */
+            --yellow-highlight: #FFD700;
             --orange-btn: #FF7043;
             --orange-hover: #FF5722;
             --text-main: #f0f0f0;
@@ -20,7 +19,6 @@
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Open Sans', sans-serif; }
-        
         h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; }
 
         body {
@@ -60,7 +58,6 @@
             letter-spacing: 1.5px;
         }
 
-        /* HERO SECTION */
         header {
             padding: 40px 0 20px;
             text-align: center;
@@ -83,7 +80,6 @@
             text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
         }
 
-        /* CARROSSEL DE IMAGENS (TOPO) */
         .carousel-container {
             width: 100%;
             max-width: 900px;
@@ -111,10 +107,9 @@
         .carousel-slide img {
             width: 100%;
             height: 100%;
-            object-fit: cover; /* Redimensiona sem distorcer */
+            object-fit: cover;
         }
 
-        /* SLIDER INTERATIVO (ANTES E DEPOIS) */
         .slider-section {
             padding: 60px 0;
             background: linear-gradient(180deg, var(--bg-dark) 0%, var(--bg-card) 100%);
@@ -164,6 +159,7 @@
             z-index: 10;
             backdrop-filter: blur(4px);
         }
+
         .label-before { left: 20px; border: 1px solid #ff6b6b; color: #ff6b6b; }
         .label-after { right: 20px; border: 1px solid var(--mint); color: var(--mint); opacity: 0; transition: opacity 0.3s; }
 
@@ -210,7 +206,6 @@
             border-radius: 2px;
         }
 
-        /* BOTÕES CTA */
         .btn-cta {
             display: inline-block;
             background: linear-gradient(45deg, var(--orange-btn), #ff9100);
@@ -245,11 +240,10 @@
             max-width: 350px;
         }
 
-        /* SEÇÃO DE DOR */
         .pain-section { padding: 80px 0; background: var(--bg-dark); }
         .section-header { text-align: center; margin-bottom: 50px; }
         .section-header h2 { font-size: 2rem; color: #fff; margin-bottom: 15px; font-weight: 800; }
-        
+
         .pain-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -263,9 +257,9 @@
             border-left: 4px solid #ff4757;
             color: #ddd;
         }
+
         .pain-card h3 { color: #ff6b6b; margin-bottom: 10px; font-weight: 700; }
 
-        /* SEÇÃO ESCOLHAS (DESTAQUE) */
         .choices-section {
             padding: 80px 0;
             background: #0f0f0f;
@@ -307,20 +301,22 @@
             display: block;
         }
 
-        /* MÓDULOS */
         .solution-section { padding: 80px 0; background: var(--bg-card); }
+
         .method-box {
             background: #111;
             padding: 40px;
             border-radius: 20px;
             border: 1px solid #333;
         }
+
         .modules-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
             gap: 12px;
             margin-top: 30px;
         }
+
         .module-item {
             background: rgba(255,255,255,0.03);
             padding: 15px;
@@ -330,7 +326,9 @@
             align-items: center;
             color: #ccc;
         }
+
         .module-icon { color: var(--mint); margin-right: 10px; font-size: 1.2rem; }
+
         .bonus-tag {
             background: var(--orange-btn);
             color: #fff;
@@ -341,7 +339,6 @@
             font-weight: 800;
         }
 
-        /* OFERTA */
         .offer-section {
             padding: 80px 0;
             background: radial-gradient(circle at center, #2a1a1a 0%, #050505 80%);
@@ -359,13 +356,15 @@
         }
 
         .old-price { text-decoration: line-through; color: #666; font-size: 1.2rem; }
-        .new-price { 
-            font-size: 3.5rem; 
-            font-weight: 900; 
-            color: var(--mint); 
-            margin: 10px 0; 
+
+        .new-price {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: var(--mint);
+            margin: 10px 0;
             font-family: 'Montserrat', sans-serif;
         }
+
         .installments { font-size: 1.4rem; color: #fff; margin-bottom: 30px; font-weight: 600; }
 
         footer {
@@ -393,11 +392,10 @@
             <span class="brand-name">Corpo dos Sonhos</span>
             <br>
             <span class="badge-online">🔒 Método Online • Aulas Gravadas • Válido por 1 Ano</span>
-            
+
             <h1 class="hero-title">Você olha no espelho e já não reconhece mais a mulher que vê?</h1>
             <p class="hero-subtitle">Imagine sua vida daqui a 20 dias...</p>
-            
-            <!-- CARROSSEL DE IMAGENS (SUBSTITUIU O VÍDEO) -->
+
             <div class="carousel-container">
                 <div class="carousel-slide active">
                     <img src="comparação1.jpg" alt="Transformação Corpo dos Sonhos 1">
@@ -414,22 +412,19 @@
         </div>
     </header>
 
-    <!-- SLIDER INTERATIVO ANTES E DEPOIS -->
     <section class="slider-section">
         <div class="container">
             <div class="section-header">
                 <h2 style="color: var(--mint);">ARRASTE E VEJA SUA TRANSFORMAÇÃO</h2>
                 <p>Veja o poder do método <strong>Corpo dos Sonhos</strong> em 20 dias</p>
             </div>
-            
+
             <div class="slider-wrapper">
-                <!-- IMAGEM ANTES -->
                 <div class="slide-content" id="before-slide">
                     <span class="slider-label label-before">HOJE</span>
                     <img src="fotoantes.jpg" alt="Antes do Método">
                 </div>
 
-                <!-- IMAGEM DEPOIS -->
                 <div class="slide-content" id="after-slide">
                     <span class="slider-label label-after" id="after-label">DAQUI A 20 DIAS</span>
                     <img src="fotodepois.jpg" alt="Depois do Método">
@@ -441,7 +436,7 @@
                     <span style="color:var(--mint); font-weight:bold;">DEPOIS</span>
                 </div>
             </div>
-            
+
             <div style="text-align: center; margin-top: 30px;">
                 <a href="https://pay.kiwify.com.br/kUMJyF2" class="btn-cta btn-small">ADQUIRA AQUI E COMECE HOJE</a>
             </div>
@@ -476,12 +471,11 @@
         </div>
     </section>
 
-    <!-- SEÇÃO DAS DUAS ESCOLHAS (EM DESTAQUE) -->
     <section class="choices-section">
         <div class="container">
             <div class="choices-container">
                 <h2 style="text-align: center; color: #fff; margin-bottom: 30px; font-size: 2rem; font-family: 'Montserrat', sans-serif;">VOCÊ TEM DUAS ESCOLHAS AGORA:</h2>
-                
+
                 <div class="choice-box choice-bad">
                     <span class="choice-title" style="color: #ff4757;">ESCOLHA 1: DESISTIR</span>
                     <p style="color: #ccc;">Fechar esta página e continuar exatamente onde está. Aceitar a vergonha do próprio corpo, a falta de libido, o inchaço diário e a frustração de não conseguir emagrecer.</p>
@@ -506,7 +500,7 @@
                     <h2 style="color: var(--mint); font-size: 2.2rem;">O QUE VOCÊ VAI RECEBER</h2>
                     <p style="color: #aaa;">Um programa definitivo focado em destravar seu metabolismo através da alimentação inteligente.</p>
                 </div>
-                
+
                 <div class="modules-grid">
                     <div class="module-item"><span class="module-icon">👋</span> Boas-vindas ao Corpo dos Sonhos</div>
                     <div class="module-item"><span class="module-icon">📝</span> Termo de Responsabilidade</div>
@@ -542,17 +536,17 @@
                     <div class="module-item"><span class="module-icon">🏆</span> Merecimento Total</div>
                     <div class="module-item"><span class="module-icon">📝</span> Lista de Compras Econômica</div>
                     <div class="module-item"><span class="module-icon">🍫</span> Adeus Compulsão Alimentar</div>
-                    
+
                     <div class="module-item" style="border-color: var(--orange-btn); background: rgba(255, 112, 67, 0.08);">
-                        <span class="module-icon">🏋️</span> Treinos com Personal (Casa) 
+                        <span class="module-icon">🏋️</span> Treinos com Personal (Casa)
                         <span class="bonus-tag">BÔNUS</span>
                     </div>
                     <div class="module-item" style="border-color: var(--orange-btn); background: rgba(255, 112, 67, 0.08);">
-                        <span class="module-icon">🦾</span> Bônus: Seu Corpo é Funcional 
+                        <span class="module-icon">🦾</span> Bônus: Seu Corpo é Funcional
                         <span class="bonus-tag">BÔNUS</span>
                     </div>
                     <div class="module-item" style="border-color: var(--orange-btn); background: rgba(255, 112, 67, 0.08);">
-                        <span class="module-icon">🥤</span> Light vs Diet: A Verdade 
+                        <span class="module-icon">🥤</span> Light vs Diet: A Verdade
                         <span class="bonus-tag">BÔNUS</span>
                     </div>
                     <div class="module-item" style="border-color: var(--orange-btn); background: rgba(255, 112, 67, 0.08);">
@@ -569,39 +563,39 @@
             <div class="price-card">
                 <h3 style="color: #fff; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 10px;">Oferta Especial Limitada</h3>
                 <p style="color: var(--mint); font-weight: 600; margin-bottom: 20px;">ACESSO VÁLIDO POR 1 ANO</p>
-                
+
                 <div style="margin: 30px 0;">
-                    <p class="old-price">De R$ 497,00</p>
+                    <p class="old-price">De R$ 47,00</p>
                     <p style="color: #fff; font-size: 1.2rem; font-weight: 300;">Por apenas 10x de</p>
-                    <div class="new-price">R$ 11,66</div>
-                    <p style="color: var(--text-muted); font-size: 1rem; margin-top: 10px;">ou R$ 97,00 à vista</p>
+                    <div class="new-price">R$ 5,65</div>
+                    <p style="color: var(--text-muted); font-size: 1rem; margin-top: 10px;">ou R$ 47,00 à vista</p>
                 </div>
 
                 <ul style="text-align: left; margin: 30px 0; color: #ddd; list-style: none; padding: 0 20px;">
                     <li style="margin-bottom: 12px; display: flex; align-items: start;">
-                        <span style="color: var(--mint); margin-right: 10px;">✓</span> 
+                        <span style="color: var(--mint); margin-right: 10px;">✓</span>
                         <div><strong>Acesso Completo ao Curso Corpo dos Sonhos</strong></div>
                     </li>
                     <li style="margin-bottom: 12px; display: flex; align-items: start;">
-                        <span style="color: var(--mint); margin-right: 10px;">✓</span> 
+                        <span style="color: var(--mint); margin-right: 10px;">✓</span>
                         <div><strong>BÔNUS 1:</strong> Guia Anti-Inchaço e Saúde Intestinal</div>
                     </li>
                     <li style="margin-bottom: 12px; display: flex; align-items: start;">
-                        <span style="color: var(--mint); margin-right: 10px;">✓</span> 
+                        <span style="color: var(--mint); margin-right: 10px;">✓</span>
                         <div><strong>BÔNUS 2:</strong> Plano de Exercícios Rápido (Casa)</div>
                     </li>
                     <li style="margin-bottom: 12px; display: flex; align-items: start;">
-                        <span style="color: var(--mint); margin-right: 10px;">✓</span> 
+                        <span style="color: var(--mint); margin-right: 10px;">✓</span>
                         <div><strong>BÔNUS 3:</strong> Guia de Receitas Completas (Doces, Salgados e Fit)</div>
                     </li>
                     <li style="margin-bottom: 12px; display: flex; align-items: start;">
-                        <span style="color: var(--mint); margin-right: 10px;">✓</span> 
+                        <span style="color: var(--mint); margin-right: 10px;">✓</span>
                         <div><strong>BÔNUS 4:</strong> eBooks Exclusivos</div>
                     </li>
                 </ul>
 
                 <a href="https://pay.kiwify.com.br/kUMJyF2" class="btn-cta">SIM! QUERO ELIMINAR ATÉ 10 KG AGORA!</a>
-                
+
                 <div style="margin-top: 30px; padding: 20px; background: rgba(255,255,255,0.05); border-radius: 10px;">
                     <p style="font-weight: bold; color: var(--mint);">GARANTIA INCONDICIONAL DE 7 DIAS</p>
                     <p style="font-size: 0.9rem; color: #aaa;">Risco Zero. Se não gostar, devolvo 100% do seu dinheiro.</p>
@@ -633,7 +627,7 @@
         slider.addEventListener('input', function() {
             const val = this.value;
             afterSlide.style.clipPath = `polygon(0 0, ${val}% 0, ${val}% 100%, 0 100%)`;
-            
+
             if(val > 10) {
                 afterLabel.style.opacity = 1;
             } else {
@@ -644,14 +638,14 @@
         // Lógica do Carrossel Automático
         let currentSlide = 0;
         const slides = document.querySelectorAll('.carousel-slide');
-        
+
         function nextSlide() {
             slides[currentSlide].classList.remove('active');
             currentSlide = (currentSlide + 1) % slides.length;
             slides[currentSlide].classList.add('active');
         }
 
-        setInterval(nextSlide, 4000); // Troca a cada 4 segundos
+        setInterval(nextSlide, 4000);
     </script>
 </body>
 </html>
